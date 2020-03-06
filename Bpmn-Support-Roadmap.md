@@ -10,6 +10,8 @@ The milestone content is subject to change and is provided for information
 lib version: `0.1.x`
 
 Bpmn elements
+- pool
+- lane
 - sequence flow
 - activities
   - task
