@@ -45,7 +45,7 @@ Bpmn elements
 - activities
   - business rules task
   - script task
-
+- bpmn extensions support
 
 # Already completed milestones
 
