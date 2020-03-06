@@ -19,6 +19,9 @@ Bpmn elements
 - events
   - start event
   - end event
+- gateways
+  - exclusive gateway
+  - parallel gateway
 - annotations
 
 
