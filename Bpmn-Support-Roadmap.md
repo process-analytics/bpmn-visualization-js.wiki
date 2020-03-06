@@ -15,7 +15,6 @@ Bpmn elements
   - task
   - service task
   - user task
-  - call activities
 - events
   - start event
   - end event
@@ -27,7 +26,9 @@ Bpmn elements
 
 ## Milestone 2
 
-- manual task
+- activities
+  - call activities
+  - manual task
 - activity boundaries (to be refined)
 - activity markers
   - loop
